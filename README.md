@@ -1,0 +1,2 @@
+# loja-smart
+sim
